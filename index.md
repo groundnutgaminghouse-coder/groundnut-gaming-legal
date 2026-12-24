@@ -17,13 +17,6 @@ A creative puzzle experience where players solve picture puzzles and progress th
 - [Privacy Policy](titan-art-puzzle/privacy-policy/)
 - [Terms & Conditions](titan-art-puzzle/terms-and-conditions/)
 
-### Titan Memory Master
-
-A memory-based card matching game.
-
-- [Privacy Policy](titan-memory-master/privacy-policy/)
-- [Terms & Conditions](titan-memory-master/terms-and-conditions/)
-
 ---
 
 ## Contact
