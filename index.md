@@ -11,12 +11,6 @@ Groundnut Gaming House is an independent game development studio based in India.
 - [Privacy Policy](/titan-art-puzzle/privacy-policy/)
 - [Terms and Conditions](/titan-art-puzzle/terms-and-conditions/)
 
-## Studio Information
-
-Learn more about Groundnut Gaming House, our games, and our development work.
-
-[Visit Groundnut Gaming House](/studio/)
-
 ## Contact Us
 
 For questions about our games, privacy practices, or these terms, contact us:
