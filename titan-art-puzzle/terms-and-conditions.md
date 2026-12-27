@@ -2,23 +2,27 @@
 permalink: /titan-art-puzzle/terms-and-conditions/
 ---
 
-# Terms And Conditions – Titan Art Puzzle
+# Terms and Conditions – Titan Art Puzzle
 
-**Last updated: November 24, 2026**
+**Last updated: December 27, 2026**
 
 Welcome to **Titan Art Puzzle**, a mobile game published by **Groundnut Gaming House** ("we", "our", or "us").
 
-By downloading, installing, or using the App, you agree to these Terms & Conditions. If you do not agree, please do not use the App.
+By downloading, installing, or using Titan Art Puzzle (the "App"), you agree to these Terms and Conditions. If you do not agree, please do not use the App.
 
 ## 1. About the App
 
-Titan Art Puzzle is a mobile puzzle game that allows users to play puzzle levels and access additional puzzle content as they progress.
+Titan Art Puzzle is a mobile picture puzzle game that allows users to solve puzzles and access additional puzzle content as they progress through the game.
+
+The App includes Normal, Hard, and Super Hard difficulty levels, hints, time and move tracking, and other gameplay features.
+
+The App is currently available in **Early Access**. Features, content, and functionality may change as the game is developed and updated.
 
 The App does not require account creation, registration, or sign-in.
 
 ## 2. Eligibility
 
-The App is intended for users aged 13 and above.
+The App is intended for users aged **13 and above** and is not specifically designed for children under 13.
 
 By using the App, you confirm that you meet the applicable age requirements in your location.
 
@@ -46,21 +50,25 @@ Some images or other content may be provided through third-party sources and may
 
 ## 5. Advertisements
 
-The App uses Google AdMob to display advertisements.
+The App uses Google AdMob to provide advertisements. Advertising may also be supplied by third-party advertising partners through mediation, including Unity Ads.
 
-Advertisements may appear during gameplay or at other points within the App.
+Advertisements may appear in different formats and at different points within the App, including banner, interstitial, and rewarded advertisements.
 
-We do not control the content, availability, or operation of advertisements provided by third parties. Any interaction with an advertisement or purchase made through an advertiser is between you and the relevant third party.
+We do not control the content, availability, or operation of advertisements provided by third parties.
 
-## 6. Internet Connection and Downloaded Content
+Any interaction with an advertisement or purchase made through an advertiser is between you and the relevant third party and may be subject to that third party's terms and policies.
 
-An internet connection may be required to display advertisements and download additional puzzle content.
+For information about advertising-related data practices, please refer to our Privacy Policy.
+
+## 6. Internet Connection and Additional Content
+
+An internet connection is required for advertising functionality and for downloading additional puzzle content.
 
 Some puzzle content may be included with the initial installation, while additional content may be downloaded as you progress through levels.
 
 You are responsible for any internet, mobile data, or other charges imposed by your network provider.
 
-We do not guarantee uninterrupted availability of internet services or remote content.
+We do not guarantee uninterrupted availability of internet services, advertising services, or remotely hosted puzzle content.
 
 ## 7. Game Progress and Device Storage
 
@@ -72,13 +80,15 @@ Uninstalling the App, clearing its data, changing devices, or experiencing devic
 
 We are not responsible for progress lost due to these circumstances.
 
-## 8. App Availability and Updates
+## 8. App Availability, Early Access, and Updates
+
+Titan Art Puzzle is currently in Early Access. During this period, the App may contain bugs, incomplete features, or content that may be changed, improved, added, or removed.
 
 We may update, modify, suspend, or discontinue any part of the App at our discretion.
 
-We may release updates to improve performance, fix bugs, introduce features, or maintain compatibility with supported devices.
+We may release updates to improve performance, fix bugs, introduce features, add puzzle content, or maintain compatibility with supported devices.
 
-We do not guarantee that every feature or service will remain available at all times.
+We do not guarantee that every feature, item of content, or service will remain available at all times.
 
 ## 9. Disclaimer
 
@@ -96,28 +106,32 @@ Nothing in these Terms excludes or limits liability that cannot legally be exclu
 
 ## 11. Privacy
 
-Your use of the App is also governed by our Privacy Policy.
+Your use of the App is also governed by our Privacy Policy, which explains how information is handled in connection with the App.
 
-Please read it here:
-
-[Privacy Policy](privacy-policy.md)
+Please read our [Privacy Policy](/titan-art-puzzle/privacy-policy/).
 
 ## 12. Changes to These Terms
 
-We may revise these Terms & Conditions from time to time.
+We may revise these Terms and Conditions from time to time.
 
-Updated terms will be published on this page with a revised "Last updated" date. Continued use of the App after changes are published constitutes acceptance of the revised Terms, to the extent permitted by applicable law.
+Updated terms will be published on this page with a revised "Last updated" date.
+
+Continued use of the App after changes are published constitutes acceptance of the revised Terms, to the extent permitted by applicable law.
 
 ## 13. Governing Law
 
-These Terms & Conditions shall be governed by the laws of India.
+These Terms and Conditions shall be governed by the laws of India.
 
 Any disputes shall be subject to the jurisdiction of the competent courts in India, subject to applicable law.
 
 ## 14. Contact Us
 
-For questions regarding these Terms & Conditions, contact:
+For questions regarding these Terms and Conditions, contact:
 
 **Groundnut Gaming House**  
 Email: groundnutgaminghouse@gmail.com  
 Country: India
+
+---
+
+© 2026 Groundnut Gaming House. All rights reserved.
